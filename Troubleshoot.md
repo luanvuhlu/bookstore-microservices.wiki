@@ -9,8 +9,8 @@ Configuration Server hadn't ran properly.
 
 ## 2. Github Action Docker does not deploy Order Service
 **Description**  
-Like the title
-** Reason**  
+Like the title  
+**Reason**  
 Haven't list services on Docker Actions  
 **Solution**  
 Udpdate _docker-image.yml_
