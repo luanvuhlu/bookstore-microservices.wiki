@@ -1660,3 +1660,4 @@ TODO
 ```
 Cannot resolve authentication failed for https://maven.pkg.github.com/luanvuhlu/bookstore-openapi/com/luanvv/bookstore/product/product-api/1.0.0/product-api-1.0.0.pom, status: 401 Unauthorized
 ```
+**Solution** Follow this guide [Working with the Apache Maven registry](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-apache-maven-registry)
