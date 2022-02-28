@@ -1654,3 +1654,9 @@ RESTARTING
 ```
 **Solution**  
 TODO
+
+## 4. Could not pull maven dependencies from Github packages
+
+```
+Cannot resolve authentication failed for https://maven.pkg.github.com/luanvuhlu/bookstore-openapi/com/luanvv/bookstore/product/product-api/1.0.0/product-api-1.0.0.pom, status: 401 Unauthorized
+```
