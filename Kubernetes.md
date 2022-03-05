@@ -43,4 +43,5 @@ $ chmod 700 get_helm.sh
 $ ./get_helm.sh
 ```
 ## 3. Kafka - TODO
-[https://www.magalix.com/blog/kafka-on-kubernetes-and-deploying-best-practice](https://www.magalix.com/blog/kafka-on-kubernetes-and-deploying-best-practice)
+[https://www.magalix.com/blog/kafka-on-kubernetes-and-deploying-best-practice](https://www.magalix.com/blog/kafka-on-kubernetes-and-deploying-best-practice)  
+[https://platform9.com/blog/how-to-set-up-and-run-kafka-on-kubernetes/](https://platform9.com/blog/how-to-set-up-and-run-kafka-on-kubernetes/)
