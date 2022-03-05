@@ -42,3 +42,5 @@ $ curl -fsSL -o get_helm.sh https://raw.githubusercontent.com/helm/helm/main/scr
 $ chmod 700 get_helm.sh
 $ ./get_helm.sh
 ```
+## .4 Kafka - TODO
+[https://www.magalix.com/blog/kafka-on-kubernetes-and-deploying-best-practice](https://www.magalix.com/blog/kafka-on-kubernetes-and-deploying-best-practice)
