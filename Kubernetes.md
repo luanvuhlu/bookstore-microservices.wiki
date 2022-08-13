@@ -45,3 +45,23 @@ $ ./get_helm.sh
 ## 3. Kafka - TODO
 [https://www.magalix.com/blog/kafka-on-kubernetes-and-deploying-best-practice](https://www.magalix.com/blog/kafka-on-kubernetes-and-deploying-best-practice)  
 [https://platform9.com/blog/how-to-set-up-and-run-kafka-on-kubernetes/](https://platform9.com/blog/how-to-set-up-and-run-kafka-on-kubernetes/)
+
+## 4. Kubernetes with Kind
+
+```bash
+cd deployment
+```
+
+Create resources
+```bash
+kubectl apply -f k8s
+```
+
+Run proxy
+```bash
+kubectl proxy
+```
+
+Access
+* Gateway: http://localhost:8001/api/v1/namespaces/default/services/http:gateway:/proxy/
+* Zipkin: http://localhost:8001/api/v1/namespaces/default/services/http:zipkin:/proxy/
